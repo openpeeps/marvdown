@@ -12,9 +12,6 @@
   <img src="https://github.com/openpeeps/marvdown/workflows/test/badge.svg" alt="Github Actions"> <img src="https://github.com/openpeeps/marvdown/workflows/docs/badge.svg" alt="Github Actions">
 </p>
 
-> [!NOTE]  
-> Marv is still in early development. Some features are not fully implemented yet. Contributions are welcome!
-
 ## 😍 Key Features
 - [x] Extremely Fast & Lightweight! [Check benchmarks](#benchmarks)
 - [x] CommonMark compliant
